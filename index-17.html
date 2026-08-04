@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yashwanth Narra - Personal Portfolio">
+  <title>Yashwanth Narra | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #f5f7fb;
+      background: #0b1020;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, 92%); margin: auto; }
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: radial-gradient(circle at top right, #243b80 0, #0b1020 45%);
+    }
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 10;
+      padding: 18px 0;
+      background: rgba(11,16,32,.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner { display:flex; justify-content:space-between; align-items:center; }
+    .logo { font-size: 1.2rem; font-weight: 800; }
+    .logo span { color:#6ea8fe; }
+    .nav-links { display:flex; gap:24px; list-style:none; }
+    .nav-links a:hover { color:#6ea8fe; }
+    .hero { padding-top: 80px; }
+    .eyebrow { color:#6ea8fe; font-weight:700; letter-spacing:2px; text-transform:uppercase; }
+    h1 { font-size: clamp(3rem, 8vw, 6rem); line-height:1; margin:16px 0; }
+    .hero p { max-width:650px; font-size:1.15rem; color:#b8c1d9; }
+    .buttons { display:flex; gap:14px; margin-top:28px; flex-wrap:wrap; }
+    .btn {
+      display:inline-block; padding:12px 20px; border-radius:10px;
+      background:#6ea8fe; color:#07101f; font-weight:700;
+    }
+    .btn.secondary { background:transparent; color:#f5f7fb; border:1px solid #34405e; }
+    section { padding:90px 0; }
+    .section-title { font-size:2rem; margin-bottom:30px; }
+    .about, .contact-card {
+      background:#121a2e; border:1px solid #26314d; border-radius:18px; padding:30px;
+    }
+    .about p, .contact-card p { color:#b8c1d9; }
+    .skills { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .skill {
+      padding:9px 14px; border-radius:999px; background:#1b2742;
+      border:1px solid #30405f; color:#dce6ff;
+    }
+    .projects {
+      display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px;
+    }
+    .project {
+      padding:24px; background:#121a2e; border:1px solid #26314d;
+      border-radius:16px;
+    }
+    .project h3 { margin-bottom:10px; }
+    .project p { color:#b8c1d9; margin-bottom:16px; }
+    footer { padding:30px 0; text-align:center; color:#8792ad; border-top:1px solid #202a43; }
+    @media (max-width: 650px) {
+      .nav-links { gap:12px; font-size:.9rem; }
+      .nav-links li:nth-child(2) { display:none; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a class="logo" href="#home">yashwanth<span>.narra</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="home">
+    <div class="container hero">
+      <div class="eyebrow">Welcome to my portfolio</div>
+      <h1>Yashwanth Narra</h1>
+      <p>
+        Hello! I'm Yashwanth Narra. This is my personal portfolio website,
+        where I showcase my skills, projects, and work.
+      </p>
+      <div class="buttons">
+        <a class="btn" href="#projects">View My Work</a>
+        <a class="btn secondary" href="#contact">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about">
+          <p>
+            Welcome to my portfolio. I am Yashwanth Narra, and I am building
+            my skills through projects, learning, and practical experience.
+            You can customize this section with your education, experience,
+            career goals, and a short introduction.
+          </p>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Web Development</span>
+            <span class="skill">Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <h3>Portfolio Website</h3>
+            <p>A responsive personal website to showcase my profile and work.</p>
+            <a class="btn" href="#">View Project</a>
+          </article>
+          <article class="project">
+            <h3>Project Two</h3>
+            <p>Add a short description of another project you have created.</p>
+            <a class="btn" href="#">View Project</a>
+          </article>
+          <article class="project">
+            <h3>Project Three</h3>
+            <p>Add your third project, achievement, or practical work here.</p>
+            <a class="btn" href="#">View Project</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-card">
+          <p>
+            Interested in working together or learning more about me?
+            Add your email, LinkedIn, GitHub, or other contact details here.
+          </p>
+          <div class="buttons">
+            <a class="btn" href="mailto:your-email@example.com">Email Me</a>
+            <a class="btn secondary" href="#">GitHub</a>
+            <a class="btn secondary" href="#">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Yashwanth Narra. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
